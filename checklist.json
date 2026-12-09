@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "물 한 컵 마시기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/water.png",
+    "type": "루틴",
+    "tags": ["아침"],
+    "minutes": 2,
+    "description": "자고 일어나면 몸이 건조해요. 일어나자마자 한 컵 마셔요."
+  },
+  {
+    "id": 2,
+    "name": "약 챙겨 먹기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/pill.png",
+    "type": "루틴",
+    "tags": ["아침"],
+    "minutes": 1,
+    "description": "식사 후 바로 먹어야 잊지 않아요."
+  },
+  {
+    "id": 3,
+    "name": "내일 입을 옷 고르기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/clothes.png",
+    "type": "루틴",
+    "tags": ["저녁"],
+    "minutes": 5,
+    "description": "전날 밤에 골라 두면 아침 시간이 줄어요."
+  },
+  {
+    "id": 4,
+    "name": "노트북 충전기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/charger.png",
+    "type": "준비물",
+    "tags": ["학교", "카페"],
+    "minutes": 1,
+    "description": "강의실 콘센트 자리는 금방 차요. 꼭 챙겨요."
+  },
+  {
+    "id": 5,
+    "name": "신분증",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/id_card.png",
+    "type": "준비물",
+    "tags": ["공연", "여행"],
+    "minutes": 1,
+    "description": "공연장 입장할 때 본인 확인이 필요해요."
+  },
+  {
+    "id": 6,
+    "name": "우산",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/umbrella.png",
+    "type": "준비물",
+    "tags": ["비 오는 날"],
+    "minutes": 1,
+    "description": "나가기 전에 날씨를 한 번 확인해요."
+  }
+]
