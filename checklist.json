@@ -1,56 +1,401 @@
 [
   {
     "id": 1,
-    "name": "물 한 컵 마시기",
-    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/water.png",
+    "name": "기상 후 밀린 연락 확인하기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/message.png",
     "type": "루틴",
-    "tags": ["아침"],
-    "minutes": 2,
-    "description": "자고 일어나면 몸이 건조해요. 일어나자마자 한 컵 마셔요."
+    "tags": [
+      "아침"
+    ],
+    "minutes": 5,
+    "description": "밤사이 온 연락을 한 번에 확인해요. 답장은 꼭 필요한 것만 짧게 해요."
   },
   {
     "id": 2,
-    "name": "약 챙겨 먹기",
+    "name": "침대 정리하기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/bed.png",
+    "type": "루틴",
+    "tags": [
+      "아침"
+    ],
+    "minutes": 2,
+    "description": "하루의 첫 번째 완료예요. 이불만 펴도 충분해요."
+  },
+  {
+    "id": 3,
+    "name": "물 한 잔 마시기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/water.png",
+    "type": "루틴",
+    "tags": [
+      "아침"
+    ],
+    "minutes": 1,
+    "description": "자고 일어나면 몸이 건조해요. 일어나자마자 한 잔 마셔요."
+  },
+  {
+    "id": 4,
+    "name": "영양제 챙겨먹기",
     "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/pill.png",
     "type": "루틴",
-    "tags": ["아침"],
+    "tags": [
+      "아침"
+    ],
     "minutes": 1,
     "description": "식사 후 바로 먹어야 잊지 않아요."
   },
   {
-    "id": 3,
-    "name": "내일 입을 옷 고르기",
-    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/clothes.png",
+    "id": 5,
+    "name": "세안 및 양치",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/wash.png",
     "type": "루틴",
-    "tags": ["저녁"],
-    "minutes": 5,
-    "description": "전날 밤에 골라 두면 아침 시간이 줄어요."
+    "tags": [
+      "아침"
+    ],
+    "minutes": 10,
+    "description": "세안과 양치를 묶어서 한 번에 끝내요."
   },
   {
-    "id": 4,
+    "id": 11,
+    "name": "머릿속에 있는 할 일 전부 적기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/write.png",
+    "type": "루틴",
+    "tags": [
+      "미루기 방지"
+    ],
+    "minutes": 5,
+    "description": "생각나는 대로 전부 적어요. 정리는 나중에 해도 돼요."
+  },
+  {
+    "id": 12,
+    "name": "오늘 반드시 해야 하는 일 1개 고르기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/pick_one.png",
+    "type": "루틴",
+    "tags": [
+      "미루기 방지"
+    ],
+    "minutes": 2,
+    "description": "적은 것 중 딱 하나만 골라요. 오늘의 할일에 적어 두면 좋아요."
+  },
+  {
+    "id": 13,
+    "name": "그 일을 행동으로 쪼개기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/split.png",
+    "type": "루틴",
+    "tags": [
+      "미루기 방지"
+    ],
+    "minutes": 5,
+    "description": "'과제하기' 대신 '파일 열기'처럼 바로 할 수 있는 크기로 나눠요."
+  },
+  {
+    "id": 14,
+    "name": "필요한 물건 꺼내기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/take_out.png",
+    "type": "루틴",
+    "tags": [
+      "미루기 방지"
+    ],
+    "minutes": 2,
+    "description": "노트북, 책, 펜처럼 시작에 필요한 것을 눈앞에 꺼내 둬요."
+  },
+  {
+    "id": 15,
+    "name": "타이머 5분 설정하기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/timer.png",
+    "type": "루틴",
+    "tags": [
+      "미루기 방지"
+    ],
+    "minutes": 1,
+    "description": "딱 5분만 하기로 정해요. 끝이 보이면 시작이 쉬워져요."
+  },
+  {
+    "id": 16,
+    "name": "5분동안 일단 시작하기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/start.png",
+    "type": "루틴",
+    "tags": [
+      "미루기 방지"
+    ],
+    "minutes": 5,
+    "description": "잘하려고 하지 말고 5분 동안 손만 움직여요."
+  },
+  {
+    "id": 17,
+    "name": "계속할지 쉴지 결정하기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/decide.png",
+    "type": "루틴",
+    "tags": [
+      "미루기 방지"
+    ],
+    "minutes": 1,
+    "description": "5분 뒤에 계속할지 쉴지 정해요. 쉬어도 시작한 것만으로 성공이에요."
+  },
+  {
+    "id": 21,
+    "name": "세안 및 양치",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/wash.png",
+    "type": "루틴",
+    "tags": [
+      "저녁"
+    ],
+    "minutes": 10,
+    "description": "하루를 마무리하는 첫 단계예요."
+  },
+  {
+    "id": 22,
+    "name": "안 읽은 카톡 확인하기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/chat.png",
+    "type": "루틴",
+    "tags": [
+      "저녁"
+    ],
+    "minutes": 5,
+    "description": "놓친 연락이 없는지 확인하고 내일로 미룰 것은 메모해요."
+  },
+  {
+    "id": 23,
+    "name": "내일 캘린더 확인하기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/calendar.png",
+    "type": "루틴",
+    "tags": [
+      "저녁"
+    ],
+    "minutes": 3,
+    "description": "내일 일정과 마감을 미리 확인해요."
+  },
+  {
+    "id": 24,
+    "name": "내일 준비물 챙기기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/pack.png",
+    "type": "루틴",
+    "tags": [
+      "저녁"
+    ],
+    "minutes": 5,
+    "description": "내일 상황에 맞는 준비물을 전날 밤에 가방에 넣어 둬요."
+  },
+  {
+    "id": 31,
+    "name": "30분 이상 운동하기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/exercise.png",
+    "type": "루틴",
+    "tags": [
+      "컨디션 좋은 날"
+    ],
+    "minutes": 30,
+    "description": "기운이 남는 날에만 해요. 산책도 운동이에요."
+  },
+  {
+    "id": 32,
+    "name": "20분 이상 독서하기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/book.png",
+    "type": "루틴",
+    "tags": [
+      "컨디션 좋은 날"
+    ],
+    "minutes": 20,
+    "description": "휴대폰을 멀리 두고 읽어요."
+  },
+  {
+    "id": 33,
+    "name": "방 전체 청소하기",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/clean.png",
+    "type": "루틴",
+    "tags": [
+      "컨디션 좋은 날"
+    ],
+    "minutes": 30,
+    "description": "한 구역씩 끝내며 정리해요."
+  },
+  {
+    "id": 101,
     "name": "노트북 충전기",
     "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/charger.png",
     "type": "준비물",
-    "tags": ["학교", "카페"],
+    "tags": [
+      "학교",
+      "카페",
+      "여행"
+    ],
     "minutes": 1,
     "description": "강의실 콘센트 자리는 금방 차요. 꼭 챙겨요."
   },
   {
-    "id": 5,
+    "id": 102,
     "name": "신분증",
     "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/id_card.png",
     "type": "준비물",
-    "tags": ["공연", "여행"],
+    "tags": [
+      "공연",
+      "여행"
+    ],
     "minutes": 1,
-    "description": "공연장 입장할 때 본인 확인이 필요해요."
+    "description": "공연장 입장이나 숙소 체크인 때 본인 확인이 필요해요."
   },
   {
-    "id": 6,
+    "id": 103,
     "name": "우산",
     "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/umbrella.png",
     "type": "준비물",
-    "tags": ["비 오는 날"],
+    "tags": [
+      "비 오는 날"
+    ],
     "minutes": 1,
     "description": "나가기 전에 날씨를 한 번 확인해요."
+  },
+  {
+    "id": 104,
+    "name": "지갑",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/wallet.png",
+    "type": "준비물",
+    "tags": [
+      "학교",
+      "카페",
+      "공연",
+      "여행"
+    ],
+    "minutes": 1,
+    "description": "카드와 교통카드가 들어 있는지 확인해요."
+  },
+  {
+    "id": 106,
+    "name": "이어폰",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/earphones.png",
+    "type": "준비물",
+    "tags": [
+      "학교",
+      "카페",
+      "여행"
+    ],
+    "minutes": 1,
+    "description": "충전이 되어 있는지도 같이 확인해요."
+  },
+  {
+    "id": 107,
+    "name": "보조배터리",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/power_bank.png",
+    "type": "준비물",
+    "tags": [
+      "카페",
+      "공연",
+      "여행"
+    ],
+    "minutes": 1,
+    "description": "전날 밤에 충전해 두면 좋아요."
+  },
+  {
+    "id": 108,
+    "name": "텀블러",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/tumbler.png",
+    "type": "준비물",
+    "tags": [
+      "학교",
+      "카페"
+    ],
+    "minutes": 1,
+    "description": "카페에서 할인받고 물도 챙겨 마실 수 있어요."
+  },
+  {
+    "id": 109,
+    "name": "노트북",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/laptop.png",
+    "type": "준비물",
+    "tags": [
+      "학교",
+      "카페"
+    ],
+    "minutes": 1,
+    "description": "수업 자료와 과제 파일이 있는지 확인해요."
+  },
+  {
+    "id": 110,
+    "name": "필통",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/pencil_case.png",
+    "type": "준비물",
+    "tags": [
+      "학교"
+    ],
+    "minutes": 1,
+    "description": "펜과 샤프, 지우개를 챙겨요."
+  },
+  {
+    "id": 111,
+    "name": "교재와 노트",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/notebook.png",
+    "type": "준비물",
+    "tags": [
+      "학교"
+    ],
+    "minutes": 1,
+    "description": "오늘 시간표에 맞는 교재를 챙겨요."
+  },
+  {
+    "id": 113,
+    "name": "공연 티켓",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/ticket.png",
+    "type": "준비물",
+    "tags": [
+      "공연"
+    ],
+    "minutes": 1,
+    "description": "모바일 티켓이면 미리 캡처해 둬요."
+  },
+  {
+    "id": 114,
+    "name": "응원봉",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/lightstick.png",
+    "type": "준비물",
+    "tags": [
+      "공연"
+    ],
+    "minutes": 1,
+    "description": "건전지가 남아 있는지 확인해요."
+  },
+  {
+    "id": 115,
+    "name": "상비약",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/medicine.png",
+    "type": "준비물",
+    "tags": [
+      "여행"
+    ],
+    "minutes": 1,
+    "description": "두통약, 소화제, 밴드를 작은 파우치에 넣어요."
+  },
+  {
+    "id": 116,
+    "name": "세면도구",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/toiletries.png",
+    "type": "준비물",
+    "tags": [
+      "여행"
+    ],
+    "minutes": 1,
+    "description": "칫솔, 치약, 클렌징을 한 파우치에 모아요."
+  },
+  {
+    "id": 117,
+    "name": "여벌 양말",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/socks.png",
+    "type": "준비물",
+    "tags": [
+      "비 오는 날",
+      "여행"
+    ],
+    "minutes": 1,
+    "description": "신발이 젖어도 갈아 신을 수 있어요."
+  },
+  {
+    "id": 118,
+    "name": "작은 수건",
+    "imgSrc": "https://raw.githubusercontent.com/yoojiwon28/checklist-data/main/towel.png",
+    "type": "준비물",
+    "tags": [
+      "비 오는 날",
+      "공연"
+    ],
+    "minutes": 1,
+    "description": "젖은 가방이나 땀을 닦을 때 써요."
   }
 ]
